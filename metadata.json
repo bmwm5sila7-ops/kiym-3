@@ -1,0 +1,6 @@
+{
+  "name": "AvtoZamin",
+  "description": "O'zbekistondagi zamonaviy avtoelon platformasi: 3D shou-rum, ranglar palitrasi va ilg'or qidiruv filtrlari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
